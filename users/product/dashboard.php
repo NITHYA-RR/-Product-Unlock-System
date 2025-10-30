@@ -1,5 +1,6 @@
 <?php
 include $_SERVER['DOCUMENT_ROOT'].'/database/db.php';
+
 session_start();
 
 if (!isset($_SESSION['user_id'])) {
